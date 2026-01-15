@@ -25,7 +25,7 @@ const SERVICES = [
 
 export default function Services() {
   return (
-    <section id="servicios" className="py-32 bg-black">
+    <section id="services" className="py-32 bg-black">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         {/* Header - CENTRADO */}
         <div className="mb-20 text-center">
@@ -83,8 +83,8 @@ export default function Services() {
             ¿Tienes un proyecto en mente?
           </p>
           <a
-            href="#contacto"
-            className="inline-block px-12 py-4 bg-[#FFD600] text-black font-bold text-sm uppercase tracking-wide hover:bg-white transition-all duration-300 hover:scale-105 active:scale-95 shadow-2xl shadow-[#FFD600]/40"
+            href="#contact"
+            className="inline-block px-12 py-4 bg-[#FFD600] text-black font-bold text-sm uppercase tracking-wide hover:bg-white transition-all duration-300 hover:scale-105 active:scale-95"
           >
             Hablemos de tu Proyecto
           </a>

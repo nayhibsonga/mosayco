@@ -67,7 +67,7 @@ const PROJECTS: Project[] = [
 
 export default function ProjectsGrid() {
   return (
-    <section id="proyectos" className="py-32 bg-black">
+    <section id="projects" className="py-32 bg-black">
       <div className="max-w-[1920px] mx-auto px-8 lg:px-16 xl:px-24">
         {/* Header */}
         <div className="mb-20 text-center">

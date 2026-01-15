@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: 'Explora nuestro portafolio de proyectos de publicidad audiovisual y fotografía. Trabajos realizados para marcas líderes.',
 };
 
-export default function ProyectosPage() {
+export default function ProjectsPage() {
   return (
     <div className="min-h-screen bg-black">
       <Navbar />

@@ -9,7 +9,7 @@ const STATS = [
 
 export default function About() {
   return (
-    <section id="nosotros" className="py-32 bg-[#0a0a0a]">
+    <section id="about" className="py-32 bg-[#0a0a0a]">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <div className="grid lg:grid-cols-2 gap-20 items-center mb-32">
           {/* Left: Content */}
@@ -43,7 +43,7 @@ export default function About() {
                 Ver Nuestro Trabajo
               </a>
               <a
-                href="#contacto"
+                href="#contact"
                 className="px-10 py-4 border-2 border-white text-white font-bold text-sm uppercase tracking-wide text-center hover:bg-white hover:text-black transition-all duration-300"
               >
                 Trabajemos Juntos

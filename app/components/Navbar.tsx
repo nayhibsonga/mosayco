@@ -24,41 +24,41 @@ export default function Navbar() {
     >
       <div className="max-w-[1920px] mx-auto px-8 lg:px-16 xl:px-24">
         <div className="flex items-center justify-center h-24">
-          <div className="flex items-center justify-between w-full max-w-5xl gap-8">
+          <div className="flex items-center justify-between w-full max-w-7xl">
             {/* Left Menu Items */}
-            <div className="hidden md:flex items-center gap-10">
+            <div className="hidden md:flex items-center gap-10 flex-[2] justify-center">
               <Link
                 href="/co-creation"
-                className="text-sm font-semibold text-white hover:text-[#FFD600] transition-colors tracking-wide"
+                className="px-8 py-2 text-sm font-semibold text-white hover:text-[#FFD600] transition-colors tracking-wide"
               >
                 CO-CREATION
               </Link>
               <Link
-                href="/proyectos"
-                className="text-sm font-semibold text-white hover:text-[#FFD600] transition-colors tracking-wide"
+                href="/projects"
+                className="px-8 py-2 text-sm font-semibold text-white hover:text-[#FFD600] transition-colors tracking-wide"
               >
                 PROJECTS
               </Link>
             </div>
 
             {/* Logo - Center */}
-            <Link href="/" className="group flex-shrink-0">
+            <Link href="/" className="group flex-shrink-0 mx-16">
               <div className="w-12 h-12 bg-[#FFD600] rounded-full flex items-center justify-center transition-transform group-hover:scale-110">
                 <div className="w-2.5 h-7 bg-black rounded-full"></div>
               </div>
             </Link>
 
             {/* Right Menu Items */}
-            <div className="hidden md:flex items-center gap-10">
+            <div className="hidden md:flex items-center gap-10 flex-[2] justify-center">
               <Link
                 href="/services"
-                className="text-sm font-semibold text-white hover:text-[#FFD600] transition-colors tracking-wide"
+                className="px-8 py-2 text-sm font-semibold text-white hover:text-[#FFD600] transition-colors tracking-wide"
               >
                 SERVICES
               </Link>
               <Link
-                href="#contacto"
-                className="px-12 py-5 bg-[#FFD600] text-black font-bold text-sm hover:bg-white transition-all shadow-lg shadow-[#FFD600]/30 tracking-wide"
+                href="/contact"
+                className="px-8 py-2 bg-[#FFD600] text-black font-bold text-sm hover:bg-white transition-all tracking-wide"
               >
                 CONTACT
               </Link>
@@ -105,7 +105,7 @@ export default function Navbar() {
             CO-CREATION
           </Link>
           <Link
-            href="/proyectos"
+            href="/projects"
             className="text-lg font-bold text-white hover:text-[#FFD600] transition-colors tracking-wide"
             onClick={() => setMenuOpen(false)}
           >
@@ -119,8 +119,8 @@ export default function Navbar() {
             SERVICES
           </Link>
           <Link
-            href="#contacto"
-            className="px-12 py-6 bg-[#FFD600] text-black font-bold text-center hover:bg-white transition-colors shadow-lg shadow-[#FFD600]/30 tracking-wide"
+            href="/contact"
+            className="px-12 py-6 bg-[#FFD600] text-black font-bold text-center hover:bg-white transition-colors tracking-wide"
             onClick={() => setMenuOpen(false)}
           >
             CONTACT

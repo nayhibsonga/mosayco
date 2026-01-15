@@ -29,7 +29,7 @@ export default function Contact() {
   };
 
   return (
-    <section id="contacto" className="py-32 bg-black">
+    <section id="contact" className="py-32 bg-black">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <div className="grid lg:grid-cols-2 gap-20">
           {/* Left: Info */}
@@ -45,7 +45,7 @@ export default function Contact() {
             {/* Contact Info */}
             <div className="space-y-8">
               <div className="flex items-start gap-5">
-                <div className="w-14 h-14 bg-[#FFD600] flex items-center justify-center flex-shrink-0 shadow-lg shadow-[#FFD600]/30">
+                <div className="w-14 h-14 bg-[#FFD600] flex items-center justify-center flex-shrink-0">
                   <span className="text-2xl">📧</span>
                 </div>
                 <div>
@@ -60,7 +60,7 @@ export default function Contact() {
               </div>
 
               <div className="flex items-start gap-5">
-                <div className="w-14 h-14 bg-[#FFD600] flex items-center justify-center flex-shrink-0 shadow-lg shadow-[#FFD600]/30">
+                <div className="w-14 h-14 bg-[#FFD600] flex items-center justify-center flex-shrink-0">
                   <span className="text-2xl">📱</span>
                 </div>
                 <div>
@@ -75,7 +75,7 @@ export default function Contact() {
               </div>
 
               <div className="flex items-start gap-5">
-                <div className="w-14 h-14 bg-[#FFD600] flex items-center justify-center flex-shrink-0 shadow-lg shadow-[#FFD600]/30">
+                <div className="w-14 h-14 bg-[#FFD600] flex items-center justify-center flex-shrink-0">
                   <span className="text-2xl">📍</span>
                 </div>
                 <div>
@@ -206,7 +206,7 @@ export default function Contact() {
 
               <button
                 type="submit"
-                className="w-full py-4 bg-[#FFD600] text-black font-bold text-sm uppercase tracking-wider hover:bg-white transition-all duration-300 hover:scale-[1.02] active:scale-[0.98] shadow-xl shadow-[#FFD600]/40"
+                className="w-full py-4 bg-[#FFD600] text-black font-bold text-sm uppercase tracking-wider hover:bg-white transition-all duration-300 hover:scale-[1.02] active:scale-[0.98]"
               >
                 Enviar Mensaje
               </button>

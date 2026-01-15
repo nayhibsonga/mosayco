@@ -83,6 +83,63 @@ body {
 - Comentarios solo cuando sea necesario para explicar "por qué"
 - Evitar código duplicado
 
+## Idioma en el Código - REGLA CRÍTICA
+
+**TODO EL CÓDIGO DEBE ESTAR EN INGLÉS**
+
+### ✅ En Inglés (Obligatorio)
+
+- Nombres de componentes: `Navbar`, `HeroSection`, `ProjectsGrid`
+- Nombres de carpetas: `components/`, `services/`, `utils/`
+- Nombres de variables: `userName`, `isActive`, `projectList`
+- Nombres de funciones: `handleClick`, `fetchData`, `calculateTotal`
+- Nombres de clases: `UserService`, `ApiClient`
+- Nombres de interfaces/tipos: `UserProps`, `ProjectData`
+- Nombres de archivos: `hero-section.tsx`, `api-client.ts`
+- Comentarios en el código
+- Props de componentes
+- Constantes y enums
+
+### ✅ En Español (Contenido)
+
+- Texto visible para usuarios: títulos, descripciones, botones
+- Metadata SEO: titles, descriptions
+- Mensajes de error al usuario
+- Contenido de la página
+
+### Ejemplos
+
+```tsx
+// ✅ CORRECTO
+interface ProjectCardProps {
+  title: string;        // prop en inglés
+  description: string;
+  category: string;
+}
+
+export default function ProjectCard({ title, description }: ProjectCardProps) {
+  const isActive = true; // variable en inglés
+  
+  return (
+    <div className="project-card">
+      <h3>{title}</h3> {/* contenido en español está bien */}
+      <p>Nuestros proyectos más recientes</p> {/* contenido visible en español */}
+    </div>
+  );
+}
+
+// ❌ INCORRECTO
+interface PropsTarjetaProyecto { // interfaz en español
+  titulo: string;               // prop en español
+  descripcion: string;
+}
+
+function TarjetaProyecto({ titulo }: PropsTarjetaProyecto) {
+  const estaActivo = true; // variable en español
+  return <div>{titulo}</div>;
+}
+```
+
 ## Reglas de Commits
 
 - NO modificar archivos de documentación (.md) sin solicitud explícita

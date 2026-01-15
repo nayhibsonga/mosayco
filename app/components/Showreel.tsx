@@ -130,7 +130,7 @@ export default function Showreel() {
       ))}
 
       {/* View All Projects CTA */}
-      <div id="contacto" className="min-h-screen flex items-center justify-center bg-black px-6">
+      <div id="contact" className="min-h-screen flex items-center justify-center bg-black px-6">
         <div className="max-w-4xl w-full text-center">
           <h3 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-8 leading-tight">
             ¿TIENES UN <span className="text-[#FFD600]">PROYECTO</span>?
