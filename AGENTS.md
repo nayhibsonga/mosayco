@@ -48,12 +48,147 @@ body {
 - Componentes de presentación deben ser Server Components
 - Mantener la mayor cantidad de código en el servidor para mejor SEO
 
-## Estructura de Componentes
+## Estructura de Componentes - Atomic Design + Clean Architecture
 
-- Usar Atomic Design cuando sea apropiado
-- Componentes en carpetas con nombre PascalCase: `components/Button/Button.tsx`
-- Archivos de tipos separados: `Button.types.ts`
-- Exports por index: `index.ts`
+### Atomic Design (Obligatorio)
+
+**Estructura de carpetas:**
+```
+/components
+  /atoms          # Componentes indivisibles (Button, Icon, Input)
+  /molecules      # Combinación de átomos (SearchBar, FormField)
+  /organisms      # Secciones complejas (cada una en su carpeta)
+  /templates      # Layouts reutilizables
+```
+
+### Clean Architecture para TODOS los componentes (Obligatorio)
+
+**CADA componente debe estar en su propia carpeta con barrel export:**
+
+```
+/atoms
+  /Button
+    ├── Button.tsx
+    ├── Button.types.ts    # Si tiene props complejas
+    └── index.ts           # export { default } from './Button';
+  /Icon
+    ├── Icon.tsx
+    └── index.ts
+
+/molecules
+  /SearchBar
+    ├── SearchBar.tsx
+    ├── SearchBar.types.ts
+    └── index.ts
+  /FormField
+    ├── FormField.tsx
+    └── index.ts
+
+/organisms
+  /Navbar
+    ├── Navbar.tsx
+    ├── Navbar.types.ts    # Si es necesario
+    ├── useNavbar.ts       # Si tiene lógica compleja
+    └── index.ts
+  /Carousel
+    ├── Carousel.tsx
+    ├── useCarousel.ts
+    ├── types.ts
+    └── index.ts
+
+/templates
+  /PageTemplate
+    ├── PageTemplate.tsx
+    ├── PageTemplate.types.ts
+    └── index.ts
+```
+
+### Reglas de Estructura (Para TODOS los niveles)
+
+**1. Carpeta Individual:**
+- SIEMPRE crear carpeta con PascalCase para cada componente
+- Archivo principal con mismo nombre: `ComponentName/ComponentName.tsx`
+
+**2. Barrel Export (index.ts):**
+```ts
+// Para componentes default export
+export { default } from './ComponentName';
+
+// Para componentes named export
+export { ComponentName } from './ComponentName';
+export type { ComponentNameProps } from './ComponentName.types';
+```
+
+**3. Archivos de Tipos:**
+- Si el componente tiene props: `ComponentName.types.ts`
+- Si son tipos compartidos: `types.ts`
+
+**4. Hooks Personalizados:**
+- Organisms complejos: `useComponentName.ts`
+- Solo si la lógica es reutilizable o compleja
+
+**5. Constantes y Datos:**
+- Si tiene datos estáticos: `ComponentName.constants.ts`
+- Si tiene helpers: `ComponentName.helpers.ts`
+
+### Estructura Completa de Ejemplo
+
+```
+/components
+  /atoms
+    /NavigationButton
+      ├── NavigationButton.tsx
+      ├── NavigationButton.types.ts
+      └── index.ts
+    /Indicators
+      ├── Indicators.tsx
+      └── index.ts
+  
+  /molecules
+    /Thumbnails
+      ├── Thumbnails.tsx
+      ├── Thumbnails.types.ts
+      └── index.ts
+  
+  /organisms
+    /Carousel
+      ├── Carousel.tsx
+      ├── useCarousel.ts
+      ├── types.ts
+      └── index.ts
+    /Hero
+      ├── Hero.tsx
+      └── index.ts
+  
+  /templates
+    /PageTemplate
+      ├── PageTemplate.tsx
+      ├── PageTemplate.types.ts
+      └── index.ts
+```
+
+### Imports Correctos
+
+```tsx
+// ✅ CORRECTO - Importar desde carpeta con barrel export
+import Button from '@/app/components/atoms/Button';
+import SearchBar from '@/app/components/molecules/SearchBar';
+import Navbar from '@/app/components/organisms/Navbar';
+import { Carousel } from '@/app/components/organisms/Carousel';
+
+// ❌ INCORRECTO - No importar archivo específico
+import Button from '@/app/components/atoms/Button/Button';
+import Navbar from '@/app/components/organisms/Navbar/Navbar';
+```
+
+### Jerarquía de Dependencias
+
+```
+Templates → pueden usar → Organisms, Molecules, Atoms
+Organisms → pueden usar → Molecules, Atoms
+Molecules → pueden usar → Atoms
+Atoms     → NO pueden usar nada (son primitivos)
+```
 
 ## TypeScript
 

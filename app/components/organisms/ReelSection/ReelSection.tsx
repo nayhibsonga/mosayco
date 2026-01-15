@@ -36,7 +36,7 @@ export default function ReelSection() {
   return (
     <section className="relative min-h-screen flex items-center justify-center bg-black py-32">
       {/* Content */}
-      <div className="relative z-10 max-w-7xl mx-auto px-8">
+      <div className="relative z-10 w-full max-w-[1600px] mx-auto px-6 lg:px-12">
         <div className="text-center mb-20">
           <h2 className="text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 tracking-tight">
             VIDEO REEL
@@ -50,7 +50,7 @@ export default function ReelSection() {
         </div>
 
         {/* Grid of video thumbnails */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {REEL_PROJECTS.map((project) => (
             <div
               key={project.id}

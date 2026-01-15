@@ -1,15 +1,12 @@
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import Showreel from './components/Showreel';
-import Footer from './components/Footer';
+import PageTemplate from './components/templates/PageTemplate';
+import Hero from './components/organisms/Hero';
+import Showreel from './components/organisms/Showreel';
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-black">
-      <Navbar />
+    <PageTemplate>
       <Hero />
       <Showreel />
-      <Footer />
-    </div>
+    </PageTemplate>
   );
 }

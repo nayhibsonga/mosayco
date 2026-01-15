@@ -1,9 +1,8 @@
 import { Metadata } from 'next';
-import Navbar from '../components/Navbar';
-import ManifestoSection from '../components/ManifestoSection';
-import ReelSection from '../components/ReelSection';
-import GalleryCarousel from '../components/GalleryCarousel';
-import Footer from '../components/Footer';
+import PageTemplate from '../components/templates/PageTemplate';
+import ManifestoSection from '../components/organisms/ManifestoSection';
+import ReelSection from '../components/organisms/ReelSection';
+import GalleryCarousel from '../components/organisms/GalleryCarousel';
 
 export const metadata: Metadata = {
   title: 'Co-Creation | Mosayco Studios',
@@ -12,14 +11,10 @@ export const metadata: Metadata = {
 
 export default function CoCreationPage() {
   return (
-    <div className="min-h-screen bg-black">
-      <Navbar />
-      <main className="pt-24">
-        <ManifestoSection />
-        <ReelSection />
-        <GalleryCarousel />
-      </main>
-      <Footer />
-    </div>
+    <PageTemplate>
+      <ManifestoSection />
+      <ReelSection />
+      <GalleryCarousel />
+    </PageTemplate>
   );
 }

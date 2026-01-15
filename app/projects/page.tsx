@@ -1,7 +1,6 @@
 import { Metadata } from 'next';
-import Navbar from '../components/Navbar';
-import ProjectsGrid from '../components/ProjectsGrid';
-import Footer from '../components/Footer';
+import PageTemplate from '../components/templates/PageTemplate';
+import ProjectsGrid from '../components/organisms/ProjectsGrid';
 
 export const metadata: Metadata = {
   title: 'Proyectos | Mosayco Studios',
@@ -10,12 +9,8 @@ export const metadata: Metadata = {
 
 export default function ProjectsPage() {
   return (
-    <div className="min-h-screen bg-black">
-      <Navbar />
-      <main className="pt-24">
-        <ProjectsGrid />
-      </main>
-      <Footer />
-    </div>
+    <PageTemplate>
+      <ProjectsGrid />
+    </PageTemplate>
   );
 }
